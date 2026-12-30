@@ -1,0 +1,11 @@
+{
+  "name": "playwright-stdout-utf8-repro",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "trace": "playwright show-trace test-results/output-prints-non-ASCII-text/trace.zip"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}
